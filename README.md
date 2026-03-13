@@ -1,5 +1,7 @@
 # 🍽️ Zomato Restaurants Dashboard
 
+Link para acessar o dasboard: https://zomato-main.streamlit.app/
+
 Este projeto apresenta um dashboard interativo para análise de dados da plataforma Zomato, abrangendo informações de restaurantes em diversos países, cidades e tipos de culinária. O objetivo é facilitar a visualização de métricas de negócio e ajudar na descoberta dos melhores lugares para comer ao redor do mundo.
 
 
